@@ -1,31 +1,20 @@
-# Ochrona placówki zdrowia przed włamaniem
+# Ochrona radiologii przed włamaniem
 
-Wzór operacyjny do wdrożenia w przychodni, gabinecie i ambulatorium. Horyzont: 90 dni. Uzupełnia się go danymi lokalu i przyjmuje podpisem kierownika.
+Wzór operacyjny dla zakładu radiologii i pracowni diagnostyki obrazowej: RTG, TK, MR, USG, mammografia, opis i PACS. Horyzont: 90 dni. Do uzupełnienia danymi pracowni i podpisu kierownika.
 
-Nie zastępuje ustawowego planu ochrony. Taki plan (uzgodnienie z komendantem wojewódzkim Policji) dotyczy tylko obiektu wpisanego do ewidencji wojewody. Zwykła przychodnia w tej ewidencji nie jest. Szpital — czasem jest.
+To nie jest program przychodni. Łupem jest detektor, sonda i stacja opisowa. Drzwi ołowiane nie są drzwiami antywłamaniowymi.
 
-## Po co
+## Cztery warstwy
 
-Włamanie rozstrzyga się w czterech warstwach, w tej kolejności: odstraszenie, opóźnienie, wykrycie, reakcja. Kamera bez drzwi i bez umowy ze stacją monitorowania nie jest programem. Jest wydatkiem na poczucie bezpieczeństwa.
+1. Odstraszenie — na noc detektor i sondy znikają z sali, z ulicy nie widać sprzętu.
+2. Opóźnienie — osobna szafa kotwiona w murze, inny klucz niż od wejścia, rygiel na drzwiach technicznych za gantry i na rampie.
+3. Wykrycie — osobna strefa alarmu na każdą pracownię, na magazyn detektorów i na PACS. Rezonans uzgadnia serwis magnesu, nie monter z marketu.
+4. Reakcja — patrol staje przed kabiną MR. Nie wchodzi z radiem i narzędziami. Brak detektora: Policja, ubezpieczyciel, wojewódzki inspektor sanitarny.
 
-## Dla kogo
-
-Podmiot ambulatoryjny: jeden lokal, personel, który sam zamyka drzwi. Apteka korzysta z tego samego szkieletu, ale leki grup I-N, II-N i substancje II-P ma chronić co najmniej tak, jak wymaga § 2 rozporządzenia Ministra Zdrowia z 11 września 2006 r. Szpitala tym dokumentem się nie domyka.
-
-## Co jest w środku
-
-- obchód lokalu, zanim przyjmie się ofertę alarmu
-- punktacja: wariant minimum, rekomendowany albo podwyższony
-- drzwi RC2, system sygnalizacji włamania stopnia 2 albo 3, kamery tylko tam, gdzie wolno je postawić
-- pieczątki, leki kontrolowane, sprzęt, laptopy z dokumentacją
-- codzienne zamknięcie i nocny telefon ze stacji — dyżurny nie wchodzi pierwszy
-- kolejność po szkodzie: Policja, ubezpieczyciel, inspekcja farmaceutyczna, ocena naruszenia danych
-- harmonogram 1–90 dni, lista odbioru, karty klucza i protokołu
-
-Plik do druku: [Program-ochrony-placowki-przed-wlamaniem.pdf](./Program-ochrony-placowki-przed-wlamaniem.pdf)
+Plik do druku: [Program-ochrony-radiologii-przed-wlamaniem.pdf](./Program-ochrony-radiologii-przed-wlamaniem.pdf)
 
 ## Czego tu nie ma
 
-Instrukcji pokonania zabezpieczeń. Opisu cyberataku. Realizacji obowiązków NIS2 — alarm w serwerowni ich nie załatwia.
+Instrukcji pokonania zabezpieczeń. Planu zabezpieczenia źródeł promieniotwórczych — medycyna nuklearna i radioterapia idą art. 43 Prawa atomowego, nie tym wzorem. Ustawowego planu ochrony szpitala, jeśli obiekt jest w ewidencji wojewody.
 
-Wzór operacyjny, nie opinia prawna. Przed zakupem sprzętu decyduje ogólne warunki ubezpieczenia.
+Wzór operacyjny, nie opinia prawna. Przed zakupem decyduje polisa: detektor i sonda wpisane z numerem, nie „sprzęt medyczny ryczałtem”.
